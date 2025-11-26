@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="css/estilo2.css">
+  <link rel="icon" href="imagen/RegularEx-removebg-preview.png"/>
+  <link rel="icon" href="/imagen/logito.png"  type="image/x-icon"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  
+</head>
+<body>
+<header>
+  <nav class="menu">
+    <ul>
+      <img src="/imagen/logito.png" class="App-logo" alt="logo" onclick="window.location.reload()" style="cursor: pointer;">
+      <li onclick="window.location.href='index.html'">Inicio</li>
+      <li onclick="window.location.href='info.html'">Sobre el Proyecto</li>
+      <li onclick="window.location.href='maquina.html'">Máquina Expendedora</li>
+
+      <button id="toggle-theme" class="btn btn-secondary">
+        <i class="bi bi-sun-fill" style="color:black;"></i> Light / 
+        <i class="bi bi-moon-fill" style="color:black;"></i> Dark
+      </button>
+    </ul>
+  </nav>
+</header>
+
+<section class="App-header">
+  <h1>¿Qué son las Expresiones Regulares?</h1>
+  <img src="imagen/expresion.png" class="Appi-logo" alt="logo">
+  <h2>
+    Las expresiones regulares (a menudo abreviadas como regex o regexp)
+    son un método potente y flexible para describir patrones en texto. 
+    Son secuencias de caracteres que forman un patrón de búsqueda 
+    que puede utilizarse para hacer coincidir, localizar, validar, extraer, 
+    reemplazar o manipular cadenas dentro de grandes conjuntos de texto o datos. 
+    Las expresiones regulares se utilizan ampliamente en programación, análisis de datos 
+    y procesamiento de texto porque permiten realizar operaciones complejas 
+    con una sintaxis relativamente concisa.
+  </h2>
+
+  <section class="automata-info">
+    <h3>¿Qué es un Autómata Finito?</h3>
+    <img src="imagen/auto.png" class="Appi-logo2" alt="logo">
+    <h4>
+      Un autómata finito es un modelo matemático utilizado para representar sistemas con un número limitado
+      de estados. Su funcionamiento se basa en transiciones entre estos estados según las entradas recibidas.
+    </h4>
+  </section>
+</section>
+
+<main>
+  <div class="cards-container">
+    <section class="Card">
+      <h5>Principales características de las Expresiones Regulares</h5>
+       <img src="imagen/regu.jpg" class="Appi-logo4" alt="logo">
+      <p>
+        1. Definen patrones de texto: describen secuencias de caracteres que se pueden buscar, 
+        coincidir o manipular dentro de un texto.<br>
+        2. Sintaxis concisa y potente: con pocos símbolos, permiten construir búsquedas simples o patrones muy complejos.<br>
+        3. Flexibilidad: se aplican en distintos lenguajes y contextos (Python, Java, JavaScript, etc.).<br>
+        4. Precisión: permiten validar formatos específicos, como correos o contraseñas.<br>
+        5. Eficiencia: reducen la necesidad de usar código adicional para analizar cadenas.
+      </p>
+    </section>
+
+    <section class="Card">
+      <h5>Usos de las Expresiones Regulares</h5>
+      <img src="imagen/usos.jpg" alt="Reg" class="Use">
+      <p>
+        1. Coincidencia de patrones: encontrar palabras, números o secuencias específicas en un texto.<br>
+        2. Validación de datos: comprobar si una entrada cumple con un formato (como correos electrónicos o teléfonos).<br>
+        3. Búsqueda y reemplazo: modificar patrones dentro de un texto (por ejemplo, cambiar fechas o limpiar datos).<br>
+        4. Extracción de información: obtener datos concretos dentro de textos grandes.<br>
+        5. Procesamiento de archivos y logs: analizar grandes volúmenes de texto automáticamente.
+      </p>
+    </section>
+
+    <section class="Card">
+      <h5>Importancia de las Expresiones Regulares</h5>
+      <img src="imagen/importan.png" alt="Reg" class="Regi">
+      <p>
+        Las expresiones regulares son importantes porque ofrecen una forma rápida y eficiente 
+        de manejar y analizar texto. Permiten a los desarrolladores y analistas buscar, validar 
+        y manipular grandes cantidades de datos con poco código. Son una herramienta esencial 
+        en programación, análisis de datos, ciberseguridad y desarrollo web.
+      </p>
+    </section>
+    </section>
+        </section>
+    <!-- NUEVAS TARJETAS PARA EL AUTÓMATA FINITO -->
+       <div class="cards-container1">
+    <section class="Card">
+      <h5>Características del Autómata Finito</h5>
+            <img src="imagen/teori.png" alt="Reg" class="teo">
+      <p>
+        1. Tiene un número finito de estados definidos.<br>
+        2. Posee un estado inicial y uno o más estados de aceptación.<br>
+        3. Su comportamiento se basa en transiciones provocadas por símbolos de entrada.<br>
+        4. No tiene memoria más allá del estado actual (procesa símbolo por símbolo).<br>
+        5. Puede ser determinista (AFD) o no determinista (AFND).
+      </p>
+    </section>
+
+    <section class="Card">
+      <h5>Usos del Autómata Finito</h5>
+      <img src="imagen/au.png" alt="Reg" class="au">
+      <p>
+      <p>
+        1. Validación de cadenas según reglas predefinidas (como expresiones regulares).<br>
+        2. Modelado de sistemas secuenciales o máquinas de estados.<br>
+        3. Diseño de compiladores (análisis léxico).<br>
+        4. Control de procesos automáticos o circuitos digitales.<br>
+        5. Simulación de flujos lógicos en programas y protocolos.
+      </p>
+    </section>
+
+    <section class="Card">
+      <h5>Importancia del Autómata Finito</h5>
+      <img src="imagen/o.png" alt="Reg" class="o">
+      <p>
+      <p>
+        Los autómatas finitos son fundamentales en la teoría de la computación, 
+        ya que sirven como base para entender cómo las máquinas procesan información. 
+        Su simplicidad permite modelar sistemas complejos de forma clara y estructurada, 
+        además de ser esenciales en el diseño de lenguajes formales, compiladores y sistemas de control.
+      </p>
+    </section>
+</div>
+  </div>
+</main>
+<script src="tema.js"></script>
+<footer>
+  <p>Create by MR</p>
+</footer>
+</html>

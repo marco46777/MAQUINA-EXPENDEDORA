@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Máquina Expendedora Proyecto</title>
+  <link rel="icon" href="imagen/RegularEx-removebg-preview.png"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="/imagen/logito.png" onclick="window.location.href='index.html'" type="image/x-icon"/>
+  <link rel="stylesheet" href="css/estilo3.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+<header>
+  <nav class="menu">
+    <ul>
+      <img src="/imagen/logito.png" class="App-logo" alt="logo" onclick="window.location.href='index.html'" style="cursor:pointer;">
+      <li onclick="window.location.href='index.html'">Inicio</li>
+      <li onclick="window.location.href='info.html'">Sobre el Proyecto</li>
+      <li onclick="window.location.href='maquina.html'">Máquina Expendedora</li>
+      <button id="toggle-theme" class="btn btn-secondary">
+        <i class="bi bi-sun-fill" style="color:black;"></i> Light/ 
+        <i class="bi bi-moon-fill" style="color:black;"></i> Dark
+      </button>
+    </ul>
+  </nav>
+</header>
+
+<main class="container mt-5">
+  <section class="text-center mt-5">
+    <h1 style="font-size:30px; margin-top:100px;">MÁQUINA EXPENDEDORA</h1>
+    <h2 style="margin-top:20px;">Autómatas Finitos y Expresiones Regulares</h2>
+  </section>
+
+  <section class="project-desc my-4">
+    <div class="container">
+      <p class="lead text-center mx-auto" style="max-width:900px;">
+        Proyecto educativo e interactivo que simula una máquina expendedora en el navegador.
+        Integra un autómata finito Determinista para controlar los estados de la máquina (IDLE, HAS_CREDIT, DISPENSING),
+        una lista de productos con stock y precios, validaciones con expresiones regulares para la entrada
+        numérica y efectos sonoros para mejorar la experiencia. Está pensado como una demostración práctica
+        de conceptos teóricos aplicada a una interfaz usable y escalable.
+      </p>
+    </div>
+  </section>
+
+  <section class="cards-container mt-5">
+    <div class="Card">
+      <h3><i class="bi bi-code-slash me-2"></i> ¿Qué hace el código?</h3>
+      <p>
+        Simula una máquina expendedora gobernada por un autómata finito. Cada acción (insertar dinero,
+seleccionar producto, dispensar, cancelar) corresponde a transiciones entre <strong>IDLE</strong>,
+<strong>HAS_CREDIT</strong> y <strong>DISPENSING</strong>, mostrando también el estado <strong>Q</strong>
+según el saldo acumulado. Además, valida la entrada numérica con regex.
+      </p>
+    </div>
+
+    <div class="Card">
+      <h3><i class="bi bi-box-seam me-2"></i> Gestión de Productos</h3>
+      <p>
+        Los elementos se guardan en el arreglo <code>PRODUCTS</code> (id, nombre, precio, imagen, stock).
+        Al comprar, el stock se decrementa y la interfaz se actualiza con los productos disponibles.
+      </p>
+    </div>
+
+    <div class="Card">
+      <h3><i class="bi bi-play-btn me-2"></i> Interactividad y Estados</h3>
+      <p>
+        Botones y sonidos permiten al usuario interactuar (insertar monedas, elegir con teclado numérico).
+        La UI muestra mensajes y actualiza el estado del autómata en tiempo real.
+      </p>
+    </div>
+
+    <div class="Card">
+      <h3><i class="bi bi-puzzle me-2"></i> Uso de Expresiones Regulares</h3>
+      <p>
+        Se emplea <code>/^[0-9]+$/</code> para validar que el código ingresado sea numérico y evitar entradas inválidas
+        antes de seleccionar un producto.
+      </p>
+    </div>
+
+    <div class="Card">
+      <h3><i class="bi bi-lightbulb me-2"></i> Aspecto Innovador</h3>
+      <p>
+        Combina teoría (autómatas, regex) con experiencia: sonidos, UI dinámica y validaciones. Ideal para enseñanza
+        y prototipos de máquinas reales.
+      </p>
+    </div>
+
+    <div class="Card">
+      <h3><i class="bi bi-rocket-takeoff me-2"></i> Aplicaciones Futuras</h3>
+      <p>
+        Escalable a hardware real (microcontroladores), kioscos de autoservicio o simuladores educativos con métricas
+        y telemetría para análisis de uso.
+      </p>
+    </div>
+  </section>
+</main>
+<script src="tema.js"></script>
+<footer>
+  <p>Create by MR</p>
+</footer>
+</body>
+</html>

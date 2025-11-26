@@ -1,0 +1,180 @@
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #494444;
+  color: white;
+  padding: 15px 0;
+  z-index: 9999; /* esto lo mantiene sobre todo */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  height: 70px;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu li:hover {
+  color: #0dcaf0;
+}.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+  padding: 20px;
+}
+.App-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+}
+
+
+.Card {
+  background-color: #f8f9fa;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+.Card h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.Card h3 i {
+  font-size: 26px;
+  color: #007bff;
+}
+
+.Card p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+footer {
+  background-color: rgb(120, 120, 128);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+  margin-top: 150px;
+}
+footer p{
+    font-weight: bold;
+    height: 40px;
+}
+
+body.dark-mode header {
+  background-color: #1f1f1f !important;
+  border-bottom: 1px solid #333;
+}
+
+/* Nav o menú */
+body.dark-mode nav,
+body.dark-mode ul {
+  background-color: #1f1f1f !important;
+}
+
+/* Contenedor general (corrige fondo blanco del container Bootstrap) */
+body.dark-mode .container,
+body.dark-mode main,
+body.dark-mode section {
+  background-color: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+/* Tarjetas o paneles personalizados */
+body.dark-mode .Card,
+body.dark-mode .card,
+body.dark-mode .panel,
+body.dark-mode .panel1,
+body.dark-mode .teclado-panel {
+  background-color: #1e1e1e !important;
+  color: #f1f1f1 !important;
+  border: 1px solid #2a2a2a !important;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* Botones */
+body.dark-mode .btn,
+body.dark-mode button,
+body.dark-mode .coin,
+body.dark-mode .num {
+  background-color: #2a2a2a !important;
+  color: #f1f1f1 !important;
+  border: 1px solid #444 !important;
+}
+
+body.dark-mode .btn:hover,
+body.dark-mode button:hover,
+body.dark-mode .coin:hover,
+body.dark-mode .num:hover {
+  background-color: #333 !important;
+}
+
+/* Íconos */
+body.dark-mode i {
+  color: #f1f1f1 !important;
+}
+
+/* Imágenes (ligeramente atenuadas en oscuro) */
+body.dark-mode img {
+  filter: brightness(0.85) contrast(1.1);
+}
+
+/* Títulos */
+body.dark-mode h1,
+body.dark-mode h3,
+body.dark-mode h4 {
+  color: #ffffff !important;
+}
+body.dark-mode p{
+  color: white;
+}
+/* Footer */
+body.dark-mode footer {
+  background-color: #1f1f1f !important;
+  color: #f1f1f1 !important;
+}
+body.dark-mode h2{
+  color: #ffffff;
+}
+
+body.dark-mode {
+  background: none !important;           /* elimina el gradiente */
+  background-color: #17031a !important;  /* fondo oscuro */
+  color: #f1f1f1 !important;
+}
+html.dark-mode {
+  background-color: #17031a !important;  /* asegura fondo oscuro global */
+}
